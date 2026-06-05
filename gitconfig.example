@@ -1,0 +1,14 @@
+[user]
+        email = support@microsoft.com
+        name = Vasya Pupkin
+[init]
+        defaultBranch = main
+[core]
+        editor = vim
+
+
+[alias]
+        st = status
+        lg = log --oneline --graph --all --decorate
+        last = log -1 HEAD --stat
+        undo = reset HEAD~1 --mixed
